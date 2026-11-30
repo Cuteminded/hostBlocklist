@@ -4,7 +4,7 @@ A list of annoying spam domains to help users block unwanted content.<br>
  
 ## Domains
 Number of Domains: 308<br>
-Last modified: 24-11-2026<br>
+Last modified: 30-11-2026<br>
  
 ## Usage
  
