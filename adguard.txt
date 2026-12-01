@@ -4,7 +4,7 @@
 ! Description: A list of annoying spam domains to help users block unwanted content.
 ! Homepage: https://github.com/cuteminded/hostBlocklist
 ! Syntax: AdBlock
-! Number of entries: 309
+! Number of entries: 289
 !
 
 ||gate.io^
@@ -55,12 +55,10 @@
 ||mtusrede.de^
 ||otvetnow.ru^
 ||longnews.ru^
-||potsaglu.net^
 ||go.etoro.com^
 ||swag45xc.com^
 ||jump12bx.com^
 ||lift90cs.com^
-||yonmewon.com^
 ||1337games.io^
 ||fleraprt.com^
 ||zoom56vp.com^
@@ -98,7 +96,6 @@
 ||sr7pv7n5x.com^
 ||carbonads.com^
 ||sharethis.com^
-||buynenjoy.com^
 ||paysenger.com^
 ||carbonads.net^
 ||velocecdn.com^
@@ -121,7 +118,6 @@
 ||0-betsixty.com^
 ||offernow24.com^
 ||wejeestuze.net^
-||thaugnaixi.net^
 ||luckaltute.net^
 ||nexusbloom.xyz^
 ||cryptonews.com^
@@ -177,7 +173,6 @@
 ||vizoalygrenn.com^
 ||omegaadblock.net^
 ||punoamokroam.net^
-||rndskittytor.com^
 ||zeecajichaiw.net^
 ||proactiveize.com^
 ||pickmysearch.com^
@@ -194,7 +189,6 @@
 ||winonascards.com^
 ||lust-goddess.com^
 ||bqa.aitrack2.com^
-||ementseconom.org^
 ||ghabovethec.info^
 ||titanpcgames.com^
 ||simaonegoalz.com^
@@ -208,7 +202,6 @@
 ||purchase-shop.com^
 ||cointelegraph.com^
 ||aiveemtomsaix.net^
-||keejachidoaze.net^
 ||pteekauksaupt.net^
 ||buzzadnetwork.com^
 ||codeadnetwork.com^
@@ -218,12 +211,7 @@
 ||moneymakercdn.com^
 ||bestegoksites.net^
 ||ptichoolsougn.net^
-||uvodciakviysj.com^
-||naumeeshobouz.net^
 ||client.crisp.chat^
-||soundrushwave.net^
-||ngseriegentsf.org^
-||oansalsoaboaw.com^
 ||techpointspot.com^
 ||cryptosplash.care^
 ||dobyfinancial.com^
@@ -231,9 +219,7 @@
 ||eliteadblocker.net^
 ||ad-block-offer.com^
 ||getrunkhomuto.info^
-||aloatchuraimti.net^
 ||bitcoinmagazine.nl^
-||sholraidsoalro.net^
 ||wouhikeelichoo.net^
 ||adexchangeguru.com^
 ||pulseadnetwork.com^
@@ -243,7 +229,6 @@
 ||preferencenail.com^
 ||directbesparen.com^
 ||topnotchoffers.vip^
-||togetherefwuko.org^
 ||hollingerphoto.com^
 ||prijzenwinnaars.nl^
 ||instant-gaming.com^
@@ -253,14 +238,11 @@
 ||sos-de-muc-1.exo.io^
 ||shaiwourtijogno.net^
 ||ptoaheelaishard.net^
-||wugroansaghadry.com^
-||wounofoarausooy.net^
 ||brightadnetwork.com^
 ||liveadoptimizer.com^
 ||tradeadexchange.com^
 ||commercialvalue.org^
 ||eptoufeebimeesh.net^
-||kekreegaidsunge.net^
 ||ubiquittyonline.com^
 ||inrelationality.com^
 ||jumboleadmagnet.com^
@@ -288,7 +270,6 @@
 ||handbagwishesliver.com^
 ||online-casino-lijst.nl^
 ||predictivadnetwork.com^
-||ak.stikroltiltoowi.net^
 ||adblockerproshield.pro^
 ||survey-for-sucsess.com^
 ||secteltechnologies.com^
@@ -309,7 +290,6 @@
 ||download-adblock-bear.com^
 ||adexchangeperformance.com^
 ||inwardupsettingcudgel.com^
-||advanceleadgeneration.com^
 ||bestecasinozondercruks.com^
 ||pubads.g.doubleclick.uk.net^
 ||adblock-genius-download.com^
