@@ -4,7 +4,7 @@
 ! Description: A list of annoying spam domains to help users block unwanted content.
 ! Homepage: https://github.com/cuteminded/hostBlocklist
 ! Syntax: AdBlock
-! Number of entries: 308
+! Number of entries: 309
 !
 
 ||gate.io^
@@ -54,6 +54,7 @@
 ||butchao.com^
 ||mtusrede.de^
 ||otvetnow.ru^
+||longnews.ru^
 ||potsaglu.net^
 ||go.etoro.com^
 ||swag45xc.com^
