@@ -3,8 +3,8 @@
 A list of annoying spam domains to help users block unwanted content.<br>
  
 ## Domains
-Number of Domains: 292<br>
-Last modified: 02-12-2026<br>
+Number of Domains: 293<br>
+Last modified: 08-12-2026<br>
  
 ## Usage
  
