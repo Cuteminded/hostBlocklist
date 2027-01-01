@@ -4,7 +4,7 @@
 ! Description: A list of annoying spam domains to help users block unwanted content.
 ! Homepage: https://github.com/cuteminded/hostBlocklist
 ! Syntax: AdBlock
-! Number of entries: 294
+! Number of entries: 289
 !
 
 ||gate.io^
@@ -49,7 +49,6 @@
 ||plus500.com^
 ||otoadom.com^
 ||tzegilo.com^
-||pizzabar.ru^
 ||adplxmd.com^
 ||bitvavo.com^
 ||kokevoc.com^
@@ -108,7 +107,6 @@
 ||hoveltran.xyz^
 ||vault23jn.com^
 ||s0-greate.net^
-||ppebcuvty.com^
 ||setapp.sjv.io^
 ||zorftel4k.com^
 ||hero-wars.com^
@@ -119,7 +117,6 @@
 ||clarimart.com^
 ||bangeshop.com^
 ||casinoscout.nl^
-||0-betsixty.com^
 ||offernow24.com^
 ||wejeestuze.net^
 ||luckaltute.net^
@@ -138,7 +135,6 @@
 ||sourshaped.com^
 ||torvik59dz.com^
 ||runoperagx.com^
-||loopsdayes.com^
 ||nightskyes.com^
 ||adblockeru.com^
 ||mynqel69dc.com^
@@ -283,7 +279,6 @@
 ||rushleadgeneration.com^
 ||talkwithwebtraffic.com^
 ||maestroshechiceros.com^
-||bestsurferprotector.com^
 ||blastleadgeneration.com^
 ||turboleadgeneration.com^
 ||boostleadgeneration.com^
